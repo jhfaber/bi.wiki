@@ -1,10 +1,3 @@
-# NEXT ARE THE CONCEPTS TO STUDY
-
-Tipos de Bi
-Descriptivo
-
-Metodología CRISP 
-
 ## Terms to deepen
 
 ### Metodología CRISP DM
